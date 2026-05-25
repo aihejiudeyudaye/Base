@@ -1,0 +1,102 @@
+{
+  "version": 3,
+  "updatedAt": "2026-05-25",
+  "products": [
+    {
+      "appID": "6749045604",
+      "title": "Telescope",
+      "detail": {
+        "de": "Verwandeln Sie Ihr Handy in ein 30-fach Super-Teleskop! Echtzeitfilter für atemberaubende Ansichten, mehrere Linsen für perfekte Komposition und Profi-Bearbeitungstools – keine sperrige Ausrüstung mehr nötig.",
+        "zh-Hans": "让手机瞬间变身30倍超清望远镜！实时滤镜透视星河美景，多种镜头定格绝妙构图，更有专业级修图工具让每一帧都成为大片——从此告别笨重设备，随手解锁天地万象。",
+        "ja": "スマホを30倍超望遠鏡に！リアルタイムフィルターで星空を撮影、多彩なレンズとプロ級編集ツールで誰でもプロ並みの写真が撮れます。",
+        "en": "Turn your phone into a 30x super-clear telescope! Real-time filters for stunning views, multiple lenses for perfect framing, and pro-level editing tools—no bulky gear needed.",
+        "it": "Trasforma il tuo telefono in un telescopio 30x! Filtri in tempo reale per viste mozzafiato, molteplici obiettivi per composizioni perfette e strumenti professionali di editing.",
+        "ko": "스마트폰을 30배 초고화질 망원경으로! 실시간 필터로 별자리 촬영, 다양한 렌즈와 프로급 편집 도구로 누구나 프로급 사진을 찍을 수 있습니다.",
+        "zh-Hant": "讓手機瞬間變身30倍超清望遠鏡！即時濾鏡透視星河美景，多種鏡頭定格絕妙構圖，更有專業級修圖工具讓每一幀都成為大片——從此告別笨重設備，隨手解鎖天地萬象。",
+        "tr": "Telefonunuzu 30x süper teleskoba dönüştürün! Gerçek zamanlı filtrelerle yıldız manzaraları çekin, profesyonel düzenleme araçlarıyla harika fotoğraflar oluşturun.",
+        "pl": "Zamień telefon w 30× superostry teleskop! Filtry na żywo, wiele „obiektywów” i pro edycja — bez ciężkiego sprzętu.",
+        "pt-BR": "Transforme seu celular em um telescópio 30x! Filtros em tempo real para fotos incríveis, múltiplas lentes e ferramentas profissionais de edição.",
+        "es-MX": "¡Convierte tu teléfono en un telescopio 30x! Filtros en tiempo real para vistas impresionantes, múltiples lentes para composición perfecta y herramientas profesionales de edición.",
+        "ru": "Превратите телефон в 30× телескоп с чётким изображением! Фильтры в реальном времени, несколько «линз» и профессиональное редактирование — без тяжёлого оборудования.",
+        "fr": "Transformez votre téléphone en télescope 30x ! Filtres en temps réel pour des vues époustouflantes, multiples objectifs pour une composition parfaite et outils pro d'édition.",
+        "id": "Ubah ponsel Anda menjadi teleskop 30× super jernih! Filter real-time, banyak lensa untuk framing sempurna, dan editing pro—tanpa peralatan besar.",
+        "th": "เปลี่ยนมือถือเป็นกล้องโทรทรรศน์ 30× คมชัด! ฟิลเตอร์เรียลไทม์ หลายเลนส์จัดเฟรม และแต่งระดับโปร ไม่ต้องแบกอุปกรณ์หนัก",
+        "hi": "अपने फोन को 30x सुपर क्लियर टेलीस्कोप में बदलें! रीयल-टाइम फिल्टर, कई लेंस और पेशेवर संपादन उपकरण।",
+        "default": "Turn your phone into a 30x super-clear telescope! Real-time filters for stunning views, multiple lenses for perfect framing, and pro-level editing tools—no bulky gear needed."
+      },
+      "image": "telescope.png"
+    },
+    {
+      "appID": "6754057511",
+      "title": "PhotoCleaner",
+      "detail": {
+        "de": "Ihr smarter Foto-Assistent: Wischen zum Löschen, präzise Duplikaterkennung, effiziente Album-Pflege – alles lokal für Ihre Privatsphäre. Halten Sie Ihre Bibliothek sauber und sorgenfrei!",
+        "zh-Hans": "滑动删除照片的智能管家，精准查重释放空间，高效整理相册，本地处理保障隐私，让您的照片库从此清爽无忧！",
+        "ja": "スワイプで削除できるスマート写真管理アプリ。重複を正確に検出して容量を解放し、アルバムを効率整理。端末内処理でプライバシー保護、写真ライブラリをすっきり！",
+        "en": "Your smart photo assistant—swipe to delete, find duplicates to free space, organize albums efficiently, all on-device for privacy. Keep your library clean and worry-free!",
+        "it": "Il tuo assistente foto intelligente: scorri per eliminare, trova duplicati con precisione, organizza gli album, tutto in locale per la privacy. Libreria pulita e senza pensieri!",
+        "ko": "스와이프로 삭제하는 스마트 사진 관리자. 정밀 중복 검사로 공간 확보, 앨범 효율 정리, 기기 내 처리로 프라이버시 보호. 사진 라이브러리를 깔끔하게!",
+        "zh-Hant": "滑動刪除照片的智慧管家，精準查重釋放空間，高效整理相簿，本地處理保障隱私，讓您的照片庫從此清爽無憂！",
+        "tr": "Akıllı foto asistanınız: kaydırarak silin, yinelenenleri hassas bulun, albümleri verimli düzenleyin, gizlilik için yerel işlem. Kütüphaneniz temiz ve sorunsuz!",
+        "pl": "Twój inteligentny asystent zdjęć: przesuń, by usunąć, precyzyjnie znajdź duplikaty, uporządkuj albumy — wszystko lokalnie dla prywatności. Biblioteka czysta i bez zmartwień!",
+        "pt-BR": "Seu assistente inteligente de fotos: deslize para apagar, encontre duplicatas com precisão, organize álbuns e processe tudo no dispositivo para privacidade. Biblioteca limpa e sem preocupações!",
+        "es-MX": "Tu asistente inteligente de fotos: desliza para eliminar, detecta duplicados con precisión, organiza álbumes y procesa todo en el dispositivo para proteger tu privacidad. ¡Biblioteca limpia y sin preocupaciones!",
+        "ru": "Умный помощник для фото: свайп для удаления, точный поиск дубликатов, эффективная сортировка альбомов, всё локально для приватности. Библиотека чистая и без забот!",
+        "fr": "Votre assistant photo intelligent : glissez pour supprimer, détectez les doublons avec précision, organisez vos albums, tout en local pour votre vie privée. Une bibliothèque propre et sereine !",
+        "id": "Asisten foto pintar—geser untuk hapus, deteksi duplikat akurat, atur album efisien, semua diproses di perangkat untuk privasi. Perpustakaan foto tetap rapi dan tenang!",
+        "th": "ผู้ช่วยจัดการรูปอัจฉริยะ—ปัดลบ ค้นหารูปซ้ำแม่นยำ จัดอัลบั้มอย่างมีประสิทธิภาพ ประมวลผลบนเครื่องเพื่อความเป็นส่วนตัว คลังรูปสะอาดไร้กังวล!",
+        "hi": "स्मार्ट फोटो असिस्टेंट—स्वाइप से हटाएं, डुप्लिकेट खोजकर जगह बचाएं, एल्बम व्यवस्थित करें, सब कुछ डिवाइस पर प्राइवेसी के लिए। अपनी लाइब्रेरी साफ और चिंतामुक्त रखें!",
+        "default": "Your smart photo assistant—swipe to delete, find duplicates to free space, organize albums efficiently, all on-device for privacy. Keep your library clean and worry-free!"
+      },
+      "image": "photocleaner.png"
+    },
+    {
+      "appID": "6756832084",
+      "title": "Calcster",
+      "detail": {
+        "de": "Ihr privater Datenschutz-Guardian: isolierte Medienspeicherung, mehrschichtige Tarnung und Verschlüsselung, vollständig lokal ohne Upload, sichere Backups unter Ihrer Kontrolle. Private Daten bleiben verborgen und sorgenfrei!",
+        "zh-Hans": "专属私密隐私守护管家，隔离存储影音文件，多重伪装加密防护，本地处理全程无上传，安全备份随心掌控，让你的私密资料隐秘无忧！",
+        "ja": "専用プライバシーガーディアン。メディアを隔離保存、多重偽装と暗号化、端末内のみでアップロードなし、安全バックアップを自在に。プライベートデータを隠して安心！",
+        "en": "Your private privacy guardian—isolated storage for media, multi-layer disguise and encryption, fully on-device with no uploads, secure backups under your control. Keep private data hidden and worry-free!",
+        "it": "Il tuo guardiano della privacy: archiviazione isolata per media, più livelli di mimetizzazione e crittografia, tutto in locale senza upload, backup sicuri sotto il tuo controllo. Dati privati nascosti e sereni!",
+        "ko": "전용 프라이버시 가디언. 미디어 격리 저장, 다중 위장·암호화, 기기 내 처리로 업로드 없음, 안전 백업을 자유롭게. 비공개 자료를 은밀하고 안심하게!",
+        "zh-Hant": "專屬私密隱私守護管家，隔離儲存影音檔案，多重偽裝加密防護，本地處理全程無上傳，安全備份隨心掌控，讓你的私密資料隱秘無憂！",
+        "tr": "Özel gizlilik koruyucunuz: medya için izole depolama, çok katmanlı kamuflaj ve şifreleme, yükleme olmadan tamamen yerel, güvenli yedekler kontrolünüzde. Özel verileriniz gizli ve sorunsuz!",
+        "pl": "Twój prywatny strażnik prywatności: izolowane przechowywanie multimediów, wielowarstwowe maskowanie i szyfrowanie, wszystko lokalnie bez wysyłania, bezpieczne kopie pod Twoją kontrolą. Dane prywatne ukryte i bez obaw!",
+        "pt-BR": "Seu guardião de privacidade exclusivo: armazenamento isolado de mídia, múltiplas camadas de disfarce e criptografia, tudo local sem envios, backups seguros sob seu controle. Dados privados ocultos e tranquilos!",
+        "es-MX": "Tu guardián de privacidad exclusivo: almacenamiento aislado de audio y video, múltiples capas de disfraz y cifrado, todo local sin subidas, copias de seguridad bajo tu control. ¡Datos privados ocultos y sin preocupaciones!",
+        "ru": "Ваш личный страж приватности: изолированное хранение медиа, многоуровневая маскировка и шифрование, всё локально без загрузок, безопасные резервные копии под вашим контролем. Личные данные скрыты и без забот!",
+        "fr": "Votre gardien de confidentialité privé : stockage isolé des médias, multiples déguisements et chiffrement, tout en local sans envoi, sauvegardes sécurisées sous votre contrôle. Données privées cachées et sereines !",
+        "id": "Penjaga privasi eksklusif Anda—penyimpanan terisolasi untuk media, banyak lapisan kamuflase dan enkripsi, sepenuhnya lokal tanpa unggahan, cadangan aman di bawah kendali Anda. Data pribadi tersembunyi dan tenang!",
+        "th": "ผู้พิทักษ์ความเป็นส่วนตัวส่วนตัว—เก็บสื่อแยก ปกปิดและเข้ารหัสหลายชั้น ประมวลผลบนเครื่องไม่อัปโหลด สำรองข้อมูลปลอดภัยควบคุมได้ ข้อมูลส่วนตัวซ่อนและไร้กังวล!",
+        "hi": "आपका निजी प्राइवेसी गार्डियन—मीडिया अलग स्टोरेज, कई परतों की छद्म वाली और एन्क्रिप्शन, पूरी तरह डिवाइस पर बिना अपलोड, सुरक्षित बैकअप आपके नियंत्रण में। निजी डेटा छिपा और चिंतामुक्त!",
+        "default": "Your private privacy guardian—isolated storage for media, multi-layer disguise and encryption, fully on-device with no uploads, secure backups under your control. Keep private data hidden and worry-free!"
+      },
+      "image": "calcster.png"
+    },
+    {
+      "appID": "6749963542",
+      "title": "GlowCam",
+      "detail": {
+        "de": "All-in-One-Selfie-Studio mit Bildschirm-Aufhellung, schwebendem Overlay für Videoanrufe, Pro-Filtern, Beauty und voller Bearbeitung.",
+        "zh-Hans": "集屏幕补光、专业拍摄、30+滤镜、深度美颜与全能后期于一体的自拍神器。独创悬浮窗补光，可在视频通话等任意 App 顶层实时打光，拍修发一气呵成。",
+        "ja": "画面補光・プロ撮影・30以上のフィルター・美顔・全能編集を一体化した自撮りアプリ。フローティング補光でビデオ通話中もリアルタイムに美しい光を。",
+        "en": "All-in-one selfie studio with screen fill light, floating overlay for video calls, pro filters, beauty, and full editing—perfect light anywhere in seconds.",
+        "it": "Studio selfie tutto-in-uno con luce schermo, overlay flottante per videochiamate, filtri pro, beauty e editing completo.",
+        "ko": "화면 보광, 전문 촬영, 30+ 필터, 뷰티, 올인원 편집을 하나로. 플로팅 보광으로 영상 통화 등 어떤 앱 위에서도 실시간 조명.",
+        "zh-Hant": "集螢幕補光、專業拍攝、30+濾鏡、深度美顏與全能後期於一身的自拍神器。獨創懸浮窗補光，可在視訊通話等任意 App 頂層即時打光，拍修發一氣呵成。",
+        "tr": "Ekran dolgu ışığı, video aramalar için yüzen katman, pro filtreler, güzellik ve tam düzenleme — hepsi bir arada selfie stüdyosu.",
+        "pl": "Kompletne studio selfie: doświetlenie ekranu, pływająca warstwa do rozmów wideo, filtry pro, beauty i pełna edycja.",
+        "pt-BR": "Estúdio selfie completo com luz de tela, overlay flutuante para videochamadas, filtros pro, beleza e edição total.",
+        "es-MX": "Estudio selfie todo en uno con luz de pantalla, overlay flotante para videollamadas, filtros pro, belleza y edición completa.",
+        "ru": "Универсальная selfie-студия: подсветка экрана, плавающий overlay для видеозвонков, про-фильтры, beauty и полное редактирование.",
+        "fr": "Studio selfie tout-en-un : lumière d'écran, overlay flottant pour appels vidéo, filtres pro, beauté et retouche complète.",
+        "id": "Studio selfie all-in-one dengan fill light layar, overlay mengambang untuk panggilan video, filter pro, beauty, dan editing lengkap.",
+        "th": "สตูดิโอเซลฟี่ครบวงจร พร้อมไฟเติมหน้าจอ โอเวอร์เลย์ลอยสำหรับวิดีโอคอล ฟิลเตอร์โปร บิวตี้ และตัดต่อครบ.",
+        "hi": "स्क्रीन फिल लाइट, वीडियो कॉल के लिए फ्लोटिंग ओवरले, प्रो फिल्टर, ब्यूटी और पूर्ण एडिटिंग — ऑल-इन-वन सेल्फी स्टूडियो।",
+        "default": "All-in-one selfie studio with screen fill light, floating overlay for video calls, pro filters, beauty, and full editing—perfect light anywhere in seconds."
+      },
+      "image": "glowcam.png"
+    }
+  ]
+}
