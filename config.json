@@ -1,6 +1,49 @@
 {
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-05-25",
+  "promotion": {
+    "campaignId": "2026-glowcam-v1",
+    "appID": "6749963542",
+    "enable": true,
+    "title": {
+      "de": "Neu: GlowCam",
+      "zh-Hans": "新品 GlowCam 上线",
+      "ja": "新アプリ GlowCam",
+      "en": "Meet GlowCam",
+      "it": "Novità: GlowCam",
+      "ko": "신규 GlowCam",
+      "zh-Hant": "新品 GlowCam 上線",
+      "tr": "Yeni: GlowCam",
+      "pl": "Nowość: GlowCam",
+      "pt-BR": "Novidade: GlowCam",
+      "es-MX": "Nuevo: GlowCam",
+      "ru": "Новинка: GlowCam",
+      "fr": "Nouveau : GlowCam",
+      "id": "Baru: GlowCam",
+      "th": "แอปใหม่ GlowCam",
+      "hi": "नया GlowCam",
+      "default": "Meet GlowCam"
+    },
+    "detail": {
+      "de": "Selfie-Studio mit Bildschirm-Aufhellung und schwebendem Overlay für Videoanrufe.",
+      "zh-Hans": "屏幕补光自拍神器，悬浮窗可在视频通话等任意 App 顶层实时打光。",
+      "ja": "画面補光とフローティング補光で、ビデオ通話中も美しい光を。",
+      "en": "Selfie studio with screen fill light and floating overlay for video calls.",
+      "it": "Studio selfie con luce schermo e overlay flottante per videochiamate.",
+      "ko": "화면 보광과 플로팅 보광으로 영상 통화 중에도 실시간 조명.",
+      "zh-Hant": "螢幕補光自拍神器，懸浮窗可在視訊通話等任意 App 頂層即時打光。",
+      "tr": "Ekran dolgu ışığı ve video aramalar için yüzen katman.",
+      "pl": "Studio selfie z doświetleniem ekranu i warstwą do rozmów wideo.",
+      "pt-BR": "Estúdio selfie com luz de tela e overlay flutuante para videochamadas.",
+      "es-MX": "Estudio selfie con luz de pantalla y overlay flotante para videollamadas.",
+      "ru": "Selfie-студия с подсветкой экрана и overlay для видеозвонков.",
+      "fr": "Studio selfie avec lumière d'écran et overlay pour appels vidéo.",
+      "id": "Studio selfie dengan fill light layar dan overlay untuk panggilan video.",
+      "th": "สตูดิโอเซลฟี่พร้อมไฟเติมหน้าจอและโอเวอร์เลย์สำหรับวิดีโอคอล",
+      "hi": "स्क्रीन फिल लाइट और वीडियो कॉल के लिए फ्लोटिंग ओवरले वाला सेल्फी स्टूडियो।",
+      "default": "Selfie studio with screen fill light and floating overlay for video calls."
+    }
+  },
   "products": [
     {
       "appID": "6749045604",
