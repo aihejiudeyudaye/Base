@@ -1,10 +1,10 @@
 {
-  "version": 4,
+  "version": 5,
   "updatedAt": "2026-05-25",
   "promotion": {
     "campaignId": "2026-glowcam-v1",
-    "appID": "6749045604",
-    "enable": true,
+    "appID": "6749963542",
+    "enable": false,
     "title": {
       "de": "Neu: GlowCam",
       "zh-Hans": "新品 GlowCam 上线",
@@ -42,6 +42,25 @@
       "th": "สตูดิโอเซลฟี่พร้อมไฟเติมหน้าจอและโอเวอร์เลย์สำหรับวิดีโอคอล",
       "hi": "स्क्रीन फिल लाइट और वीडियो कॉल के लिए फ्लोटिंग ओवरले वाला सेल्फी स्टूडियो।",
       "default": "Selfie studio with screen fill light and floating overlay for video calls."
+    },
+    "action": {
+      "de": "Ausprobieren",
+      "zh-Hans": "去尝鲜",
+      "ja": "試してみる",
+      "en": "Try Now",
+      "it": "Prova ora",
+      "ko": "사용해 보기",
+      "zh-Hant": "去嘗鮮",
+      "tr": "Şimdi dene",
+      "pl": "Wypróbuj teraz",
+      "pt-BR": "Experimentar agora",
+      "es-MX": "Probar ahora",
+      "ru": "Попробовать",
+      "fr": "Essayer",
+      "id": "Coba sekarang",
+      "th": "ลองเลย",
+      "hi": "अभी आज़माएँ",
+      "default": "Try Now"
     }
   },
   "products": [
